@@ -1,4 +1,4 @@
-** WELCOME TO EVENT LEDGER ** 
+https://github.io/
 [![Launch Interactive Event Ledger](https://shields.io)](https://github.io)
 
 
